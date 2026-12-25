@@ -20,6 +20,16 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "12.4.0",
+          "buildVersion": "442",
+          "date": "2026-12-25",
+          "localizedDescription": "Pulse v12.4.0 (build 442): WHOOP 5.0 scoring formulas — sleep need, performance and debt, recovery, day/workout strain, and HR zones.",
+          "downloadURL": "https://github.com/0xFloppyFish/pulse-dist/releases/download/v12.4.0/Pulse-v12.4.0-ios.ipa",
+          "size": 22061613,
+          "sha256": "d9e74c7d379669291269a989f31771a1e3714156cfb8359840459409e66d2387",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "12.3.0",
           "buildVersion": "441",
           "date": "2026-12-25",
@@ -47,12 +57,12 @@
           "NSSpeechRecognitionUsageDescription": "Pulse transcribes your question on-device so you can ask the coach out loud instead of typing. Audio never leaves your iPhone."
         }
       },
-      "version": "12.3.0",
-      "buildVersion": "441",
+      "version": "12.4.0",
+      "buildVersion": "442",
       "versionDate": "2026-12-25",
-      "versionDescription": "Pulse v12.3.0 (build 441): Pulse rebrand, redesigned customizable Sleep tab with Hours vs. Needed, Apple Health via Shortcuts, Strain and Fitness detail views.",
-      "downloadURL": "https://github.com/0xFloppyFish/pulse-dist/releases/download/v12.3.0/Pulse-v12.3.0-ios.ipa",
-      "size": 21991605
+      "versionDescription": "Pulse v12.4.0 (build 442): WHOOP 5.0 scoring formulas — sleep need, performance and debt, recovery, day/workout strain, and HR zones.",
+      "downloadURL": "https://github.com/0xFloppyFish/pulse-dist/releases/download/v12.4.0/Pulse-v12.4.0-ios.ipa",
+      "size": 22061613
     }
   ],
   "news": []

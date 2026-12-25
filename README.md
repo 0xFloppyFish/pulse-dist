@@ -24,5 +24,5 @@ With the source added, SideStore/AltStore checks it on refresh. When a new Pulse
 - Bundle ID stays `app.noop.gym.local.noop`, so updates install in place and keep your data.
 - Requires iOS 17.0 or later.
 - Sideloading with a free Apple ID may require refreshing the app every 7 days in SideStore/AltStore.
-- Current release: **12.3.0** (build 441), iOS 17.0+.
-- SideStore compares the marketing version (`12.3.0`), so future updates must bump the version string, not just the build number.
+- Current release: **12.4.0** (build 442), iOS 17.0+.
+- SideStore compares the marketing version (`12.4.0`), so future updates must bump the version string, not just the build number.
