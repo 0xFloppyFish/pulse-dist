@@ -1,0 +1,59 @@
+{
+  "name": "Pulse",
+  "identifier": "com.0xfloppyfish.pulse.altstore",
+  "sourceURL": "https://raw.githubusercontent.com/0xFloppyFish/pulse-dist/main/source.json",
+  "subtitle": "Pulse — your WHOOP strap, your data, fully on-device.",
+  "description": "An AltStore / SideStore source for Pulse, the independent WHOOP companion. Add this source to get one-tap updates for the sideloaded iOS build.\n\nPulse is not affiliated with WHOOP. It reads a strap you own, directly over Bluetooth, on your own device — no WHOOP app, no subscription, no cloud.",
+  "iconURL": "https://raw.githubusercontent.com/0xFloppyFish/pulse-dist/main/icon.png",
+  "website": "https://github.com/0xFloppyFish/pulse-dist",
+  "tintColor": "44E2B0",
+  "apps": [
+    {
+      "name": "Pulse",
+      "bundleIdentifier": "app.noop.gym.local.noop",
+      "developerName": "0xFloppyFish",
+      "subtitle": "Read your own WHOOP strap, fully on-device.",
+      "localizedDescription": "Pulse talks to a WHOOP 4.0 / 5.0 / MG strap you own directly over Bluetooth — no WHOOP app, no subscription, no cloud. Live heart rate, history sync, and Pulse's own Charge / Effort / Rest scores, all computed on-device and stored only on your iPhone.\n\nIndependent and experimental; not affiliated with WHOOP.",
+      "iconURL": "https://raw.githubusercontent.com/0xFloppyFish/pulse-dist/main/icon.png",
+      "tintColor": "44E2B0",
+      "category": "lifestyle",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "12.3.0",
+          "buildVersion": "441",
+          "date": "2026-12-25",
+          "localizedDescription": "Pulse v12.3.0 (build 441): Pulse rebrand, redesigned customizable Sleep tab with Hours vs. Needed, Apple Health via Shortcuts, Strain and Fitness detail views.",
+          "downloadURL": "https://github.com/0xFloppyFish/pulse-dist/releases/download/v12.3.0/Pulse-v12.3.0-ios.ipa",
+          "size": 21991605,
+          "sha256": "bf7576e89596c8fe981bcba21e9560f248452024f90d942d7168680bacc14d57",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.healthkit.access",
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Pulse connects directly to your WHOOP strap over Bluetooth to read heart rate, R-R intervals, battery, and sensor data locally on your iPhone. Nothing leaves your device.",
+          "NSHealthShareUsageDescription": "Pulse reads your own Apple Health data on-device to compute recovery, strain, and sleep. Nothing leaves your device.",
+          "NSHealthUpdateUsageDescription": "Pulse writes the metrics it computes from your strap back into Apple Health, on-device and only when you allow it.",
+          "NSLocationWhenInUseUsageDescription": "Pulse records your route during an outdoor workout to show distance, pace, and a map, and keeps recording while the screen is off. The route stays on your device. Nothing leaves it.",
+          "NSMotionUsageDescription": "Pulse reads your iPhone's step count for a walking or running workout to show steps in the activity summary. It stays on your device. Nothing leaves it.",
+          "NSMicrophoneUsageDescription": "Pulse uses the microphone to let you ask the coach a question by voice. The audio is transcribed on-device and never leaves your iPhone.",
+          "NSSpeechRecognitionUsageDescription": "Pulse transcribes your question on-device so you can ask the coach out loud instead of typing. Audio never leaves your iPhone."
+        }
+      },
+      "version": "12.3.0",
+      "buildVersion": "441",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Pulse v12.3.0 (build 441): Pulse rebrand, redesigned customizable Sleep tab with Hours vs. Needed, Apple Health via Shortcuts, Strain and Fitness detail views.",
+      "downloadURL": "https://github.com/0xFloppyFish/pulse-dist/releases/download/v12.3.0/Pulse-v12.3.0-ios.ipa",
+      "size": 21991605
+    }
+  ],
+  "news": []
+}
